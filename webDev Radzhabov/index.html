@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDev Academy - Изучение веб-разработки</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-950 text-slate-100">
+    <nav class="fixed top-0 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-800 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                    </svg>
+                    <span class="text-xl font-bold">WebDev Academy</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-cyan-400 hover:text-cyan-300 transition-colors">Главная</a>
+                    <a href="html.html" class="text-slate-300 hover:text-cyan-400 transition-colors">HTML</a>
+                    <a href="css.html" class="text-slate-300 hover:text-cyan-400 transition-colors">CSS</a>
+                    <a href="javascript.html" class="text-slate-300 hover:text-cyan-400 transition-colors">JavaScript</a>
+                    <a href="resources.html" class="text-slate-300 hover:text-cyan-400 transition-colors">Ресурсы</a>
+                    <a href="about.html" class="text-slate-300 hover:text-cyan-400 transition-colors">О проекте</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-slate-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-slate-900 border-t border-slate-800">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-cyan-400 hover:text-cyan-300">Главная</a>
+                <a href="html.html" class="block text-slate-300 hover:text-cyan-400">HTML</a>
+                <a href="css.html" class="block text-slate-300 hover:text-cyan-400">CSS</a>
+                <a href="javascript.html" class="block text-slate-300 hover:text-cyan-400">JavaScript</a>
+                <a href="resources.html" class="block text-slate-300 hover:text-cyan-400">Ресурсы</a>
+                <a href="about.html" class="block text-slate-300 hover:text-cyan-400">О проекте</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="inline-block mb-4 px-4 py-1 bg-cyan-500/10 border border-cyan-500/20 rounded-full text-cyan-400 text-sm">
+                    Добро пожаловать в мир веб-разработки
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    Создавайте <span class="text-cyan-400">современные</span> веб-сайты
+                </h1>
+                <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+                    Изучите HTML, CSS и JavaScript с нуля. Практические уроки, примеры кода и проекты для начинающих разработчиков.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="html.html" class="px-8 py-4 bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-semibold rounded-lg transition-all transform hover:scale-105">
+                        Начать обучение
+                    </a>
+                    <a href="resources.html" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-slate-100 font-semibold rounded-lg transition-all border border-slate-700">
+                        Полезные ресурсы
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Что вы изучите</h2>
+                <p class="text-slate-400 text-lg">Три основные технологии веб-разработки</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <a href="html.html" class="group bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-orange-500/50 transition-all hover:transform hover:scale-105">
+                    <div class="w-16 h-16 bg-orange-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500/20 transition-colors">
+                        <svg class="w-10 h-10 text-orange-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 18.178l-4.62 1.256.623-7.434h8.994l.623 7.434L12 18.178zm-7.285-9.927h14.57l.623-7.434H4.092l.623 7.434z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 group-hover:text-orange-400 transition-colors">HTML</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Основа веб-страниц. Изучите структуру документов, семантические теги и создание контента.
+                    </p>
+                </a>
+
+                <a href="css.html" class="group bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-blue-500/50 transition-all hover:transform hover:scale-105">
+                    <div class="w-16 h-16 bg-blue-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition-colors">
+                        <svg class="w-10 h-10 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M4.192 3.143h15.615l-1.42 16.034-6.404 1.812-6.369-1.813L4.192 3.143zM16.9 6.424l-9.8-.002.158 1.949 7.529.002-.189 2.02H9.66l.179 1.913h4.597l-.272 2.62-2.164.598-2.197-.603-.141-1.569h-1.94l.216 2.867L12 17.484l3.995-1.137.905-9.923z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 group-hover:text-blue-400 transition-colors">CSS</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Стилизация и дизайн. Научитесь создавать красивые, адаптивные интерфейсы с анимациями.
+                    </p>
+                </a>
+
+                <a href="javascript.html" class="group bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-yellow-500/50 transition-all hover:transform hover:scale-105">
+                    <div class="w-16 h-16 bg-yellow-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-yellow-500/20 transition-colors">
+                        <svg class="w-10 h-10 text-yellow-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M3 3h18v18H3V3zm16.525 13.707c-.131-.821-.666-1.511-2.252-2.155-.552-.259-1.165-.438-1.349-.854-.068-.248-.078-.382-.034-.529.113-.484.687-.629 1.137-.495.293.09.563.315.732.676.775-.507.775-.507 1.316-.844-.203-.314-.304-.451-.439-.586-.473-.528-1.103-.798-2.126-.775l-.528.067c-.507.124-.991.395-1.283.754-.855.968-.611 2.648.68 3.342 1.278.738 3.146.901 3.382 1.603.24.78-.174 1.122-1.035 1.186-.873.069-1.409-.229-1.955-.867l-1.372.788c.157.359.337.517.607.832 1.305 1.316 4.568 1.249 5.153-.754.021-.067.18-.528.056-1.237l.034.049zm-6.737-5.434h-1.686c0 1.453-.007 2.898-.007 4.354 0 .924.047 1.772-.104 2.033-.247.517-.886.451-1.175.359-.297-.146-.448-.349-.623-.641-.047-.078-.082-.146-.095-.146l-1.368.844c.229.473.563.879.994 1.137.641.383 1.502.507 2.404.305.588-.17 1.095-.519 1.358-1.059.384-.697.302-1.553.299-2.509.008-1.541 0-3.083 0-4.635l.003-.042z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 group-hover:text-yellow-400 transition-colors">JavaScript</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Интерактивность и логика. Создавайте динамические веб-приложения с современным JS.
+                    </p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Путь обучения</h2>
+                <p class="text-slate-400 text-lg">Пошаговый план для начинающих</p>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="flex gap-6 items-start group">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500/10 border-2 border-cyan-500 rounded-full flex items-center justify-center text-cyan-400 font-bold group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                        1
+                    </div>
+                    <div class="flex-1 bg-slate-800/50 border border-slate-700 rounded-lg p-6 group-hover:border-cyan-500/50 transition-all">
+                        <h3 class="text-xl font-bold mb-2">Основы HTML</h3>
+                        <p class="text-slate-400">Начните с изучения структуры веб-страниц, тегов и семантической разметки.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start group">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500/10 border-2 border-cyan-500 rounded-full flex items-center justify-center text-cyan-400 font-bold group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                        2
+                    </div>
+                    <div class="flex-1 bg-slate-800/50 border border-slate-700 rounded-lg p-6 group-hover:border-cyan-500/50 transition-all">
+                        <h3 class="text-xl font-bold mb-2">Стилизация с CSS</h3>
+                        <p class="text-slate-400">Научитесь создавать красивые дизайны, работать с цветами, шрифтами и макетами.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start group">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500/10 border-2 border-cyan-500 rounded-full flex items-center justify-center text-cyan-400 font-bold group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                        3
+                    </div>
+                    <div class="flex-1 bg-slate-800/50 border border-slate-700 rounded-lg p-6 group-hover:border-cyan-500/50 transition-all">
+                        <h3 class="text-xl font-bold mb-2">Программирование на JavaScript</h3>
+                        <p class="text-slate-400">Добавьте интерактивность: обработка событий, работа с DOM, создание приложений.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start group">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500/10 border-2 border-cyan-500 rounded-full flex items-center justify-center text-cyan-400 font-bold group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                        4
+                    </div>
+                    <div class="flex-1 bg-slate-800/50 border border-slate-700 rounded-lg p-6 group-hover:border-cyan-500/50 transition-all">
+                        <h3 class="text-xl font-bold mb-2">Практические проекты</h3>
+                        <p class="text-slate-400">Создавайте реальные проекты: портфолио, блоги, интерактивные приложения.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Готовы начать?</h2>
+            <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+                Присоединяйтесь к тысячам разработчиков, которые уже создают удивительные веб-сайты
+            </p>
+            <a href="html.html" class="inline-block px-8 py-4 bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-semibold rounded-lg transition-all transform hover:scale-105">
+                Начать с HTML
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 px-4 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                        </svg>
+                        <span class="font-bold">WebDev Academy</span>
+                    </div>
+                    <p class="text-slate-400 text-sm">Изучайте веб-разработку с нуля</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Обучение</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="html.html" class="hover:text-cyan-400 transition-colors">HTML</a></li>
+                        <li><a href="css.html" class="hover:text-cyan-400 transition-colors">CSS</a></li>
+                        <li><a href="javascript.html" class="hover:text-cyan-400 transition-colors">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Ресурсы</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="resources.html" class="hover:text-cyan-400 transition-colors">Документация</a></li>
+                        <li><a href="resources.html" class="hover:text-cyan-400 transition-colors">Примеры кода</a></li>
+                        <li><a href="resources.html" class="hover:text-cyan-400 transition-colors">Инструменты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Связь</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                    <li>
+                        <a href="https://vk.com/bo__ng" 
+                        class="hover:text-cyan-400 transition-colors" 
+                        target="_blank" 
+                        rel="noopener noreferrer">
+                        VK
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/qr/C6XA3P54KKNVN1" 
+                        class="hover:text-cyan-400 transition-colors" 
+                        target="_blank" 
+                        rel="noopener noreferrer">
+                        WhatsApp
+                        </a>
+                    </li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-center text-slate-400 text-sm">
+                <p>&copy; 2025 ДГУ ФИиИТ Раджабов.Б.П</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

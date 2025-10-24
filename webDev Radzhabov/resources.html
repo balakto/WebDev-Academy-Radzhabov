@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ресурсы - WebDev Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-950 text-slate-100">
+    <nav class="fixed top-0 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-800 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                    </svg>
+                    <span class="text-xl font-bold">WebDev Academy</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-slate-300 hover:text-cyan-400 transition-colors">Главная</a>
+                    <a href="html.html" class="text-slate-300 hover:text-cyan-400 transition-colors">HTML</a>
+                    <a href="css.html" class="text-slate-300 hover:text-cyan-400 transition-colors">CSS</a>
+                    <a href="javascript.html" class="text-slate-300 hover:text-cyan-400 transition-colors">JavaScript</a>
+                    <a href="resources.html" class="text-cyan-400 hover:text-cyan-300 transition-colors">Ресурсы</a>
+                    <a href="about.html" class="text-slate-300 hover:text-cyan-400 transition-colors">О проекте</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-slate-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-slate-900 border-t border-slate-800">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-slate-300 hover:text-cyan-400">Главная</a>
+                <a href="html.html" class="block text-slate-300 hover:text-cyan-400">HTML</a>
+                <a href="css.html" class="block text-slate-300 hover:text-cyan-400">CSS</a>
+                <a href="javascript.html" class="block text-slate-300 hover:text-cyan-400">JavaScript</a>
+                <a href="resources.html" class="block text-cyan-400 hover:text-cyan-300">Ресурсы</a>
+                <a href="about.html" class="block text-slate-300 hover:text-cyan-400">О проекте</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-12 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Полезные ресурсы</h1>
+            <p class="text-xl text-slate-400 leading-relaxed max-w-3xl mx-auto">
+                Коллекция лучших инструментов, документации и платформ для изучения веб-разработки
+            </p>
+        </div>
+    </section>
+
+    <section class="py-16 px-4">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253a1.724 1.724 0 00-2.573 1.066c-1.543-.94-3.31.826-2.37 2.37a1.724 1.724 0 00-1.065 2.572c-1.756.426-1.756 2.924 0 3.35a1.724 1.724 0 001.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 002.572-1.065z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    Документация
+                </h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <a href="https://developer.mozilla.org/ru/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:transform hover:scale-105">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center">
+                                <span class="text-2xl">📄</span>
+                            </div>
+                            <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">MDN Web Docs</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-3">Полная документация по HTML, CSS и JavaScript от Mozilla</p>
+                        <span class="text-cyan-400 text-xs">developer.mozilla.org →</span>
+                    </a>
+                    <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:transform hover:scale-105">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center">
+                                <span class="text-2xl">🌐</span>
+                            </div>
+                            <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">W3Schools</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-3">Учебные материалы и справочники для начинающих</p>
+                        <span class="text-cyan-400 text-xs">w3schools.com →</span>
+                    </a>
+                    <a href="https://learn.javascript.ru/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:transform hover:scale-105">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 bg-yellow-500/10 rounded-lg flex items-center justify-center">
+                                <span class="text-2xl">📚</span>
+                            </div>
+                            <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">JavaScript.info</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-3">Современный учебник по JavaScript с примерами</p>
+                        <span class="text-cyan-400 text-xs">learn.javascript.ru →</span>
+                    </a>
+                    <a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:transform hover:scale-105">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center">
+                                <span class="text-2xl">📖</span>
+                            </div>
+                            <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">HTML Спецификация</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-3">Официальная спецификация HTML от WHATWG</p>
+                        <span class="text-cyan-400 text-xs">html.spec.whatwg.org →</span>
+                    </a>
+                    <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:transform hover:scale-105">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center">
+                                <span class="text-2xl">🎨</span>
+                            </div>
+                            <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">CSS W3C</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-3">Официальная документация CSS от W3C</p>
+                        <span class="text-cyan-400 text-xs">w3.org/Style/CSS →</span>
+                    </a>
+                    <a href="https://caniuse.com/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all hover:transform hover:scale-105">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center">
+                                <span class="text-2xl">✅</span>
+                            </div>
+                            <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">Can I Use</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-3">Проверка поддержки веб-технологий браузерами</p>
+                        <span class="text-cyan-400 text-xs">caniuse.com →</span>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                    </svg>
+                    Платформы для обучения
+                </h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">freeCodeCamp</h3>
+                        <p class="text-slate-400 mb-4">Бесплатные интерактивные курсы по веб-разработке с сертификатами. Более 3000 часов контента.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyan-400 text-sm">Бесплатно</span>
+                            <span class="text-cyan-400 text-xs">freecodecamp.org →</span>
+                        </div>
+                    </a>
+                    <a href="https://www.codecademy.com/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">Codecademy</h3>
+                        <p class="text-slate-400 mb-4">Интерактивные уроки программирования для начинающих. Практика в браузере.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyan-400 text-sm">Freemium</span>
+                            <span class="text-cyan-400 text-xs">codecademy.com →</span>
+                        </div>
+                    </a>
+                    <a href="https://www.frontendmentor.io/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">Frontend Mentor</h3>
+                        <p class="text-slate-400 mb-4">Реальные проекты для практики фронтенд-разработки. Дизайны и задания для портфолио.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyan-400 text-sm">Бесплатно</span>
+                            <span class="text-cyan-400 text-xs">frontendmentor.io →</span>
+                        </div>
+                    </a>
+                    <a href="https://scrimba.com/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">Scrimba</h3>
+                        <p class="text-slate-400 mb-4">Интерактивные скринкасты с возможностью редактирования кода прямо в видео.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyan-400 text-sm">Freemium</span>
+                            <span class="text-cyan-400 text-xs">scrimba.com →</span>
+                        </div>
+                    </a>
+                    <a href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">The Odin Project</h3>
+                        <p class="text-slate-400 mb-4">Полный бесплатный курс веб-разработки от основ до продвинутого уровня.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyan-400 text-sm">Бесплатно</span>
+                            <span class="text-cyan-400 text-xs">theodinproject.com →</span>
+                        </div>
+                    </a>
+                    <a href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">Coursera</h3>
+                        <p class="text-slate-400 mb-4">Курсы от ведущих университетов и компаний. Сертификаты и специализации.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyan-400 text-sm">Freemium</span>
+                            <span class="text-cyan-400 text-xs">coursera.org →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    Инструменты разработчика
+                </h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">VS Code</h3>
+                        <p class="text-slate-400 text-sm mb-3">Популярный редактор кода от Microsoft с множеством расширений</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Редактор</span>
+                        <p class="text-cyan-400 text-xs">code.visualstudio.com →</p>
+                    </a>
+                    <a href="https://developer.chrome.com/docs/devtools/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Chrome DevTools</h3>
+                        <p class="text-slate-400 text-sm mb-3">Инструменты отладки и анализа в браузере Chrome</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Отладка</span>
+                        <p class="text-cyan-400 text-xs">developer.chrome.com →</p>
+                    </a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Git & GitHub</h3>
+                        <p class="text-slate-400 text-sm mb-3">Система контроля версий и хостинг кода</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Версионирование</span>
+                        <p class="text-cyan-400 text-xs">github.com →</p>
+                    </a>
+                    <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Figma</h3>
+                        <p class="text-slate-400 text-sm mb-3">Инструмент для дизайна интерфейсов и прототипирования</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Дизайн</span>
+                        <p class="text-cyan-400 text-xs">figma.com →</p>
+                    </a>
+                    <a href="https://codepen.io/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">CodePen</h3>
+                        <p class="text-slate-400 text-sm mb-3">Онлайн-редактор для экспериментов с HTML, CSS, JS</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Песочница</span>
+                        <p class="text-cyan-400 text-xs">codepen.io →</p>
+                    </a>
+                    <a href="https://developer.chrome.com/docs/lighthouse/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Lighthouse</h3>
+                        <p class="text-slate-400 text-sm mb-3">Аудит производительности, доступности и SEO сайта</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Оптимизация</span>
+                        <p class="text-cyan-400 text-xs">developer.chrome.com →</p>
+                    </a>
+                    <a href="https://prettier.io/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Prettier</h3>
+                        <p class="text-slate-400 text-sm mb-3">Автоматическое форматирование кода</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Форматирование</span>
+                        <p class="text-cyan-400 text-xs">prettier.io →</p>
+                    </a>
+                    <a href="https://eslint.org/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">ESLint</h3>
+                        <p class="text-slate-400 text-sm mb-3">Анализатор кода JavaScript для поиска проблем</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">Линтер</span>
+                        <p class="text-cyan-400 text-xs">eslint.org →</p>
+                    </a>
+                    <a href="https://www.postman.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Postman</h3>
+                        <p class="text-slate-400 text-sm mb-3">Тестирование и разработка API</p>
+                        <span class="inline-block px-3 py-1 bg-slate-800 rounded text-xs mb-2">API</span>
+                        <p class="text-cyan-400 text-xs">postman.com →</p>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                    </svg>
+                    Сообщества
+                </h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <a href="https://stackoverflow.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400">Stack Overflow</h3>
+                        <p class="text-slate-400 mb-3">Крупнейшее сообщество для вопросов и ответов по программированию</p>
+                        <span class="text-cyan-400 text-xs">stackoverflow.com →</span>
+                    </a>
+                    <a href="https://dev.to/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400">Dev.to</h3>
+                        <p class="text-slate-400 mb-3">Платформа для публикации статей и обмена опытом разработчиков</p>
+                        <span class="text-cyan-400 text-xs">dev.to →</span>
+                    </a>
+                    <a href="https://www.reddit.com/r/webdev/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400">Reddit r/webdev</h3>
+                        <p class="text-slate-400 mb-3">Активное сообщество веб-разработчиков на Reddit</p>
+                        <span class="text-cyan-400 text-xs">reddit.com/r/webdev →</span>
+                    </a>
+                    <a href="https://discord.com/invite/programming" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400">Discord серверы</h3>
+                        <p class="text-slate-400 mb-3">Множество серверов для общения и помощи начинающим разработчикам</p>
+                        <span class="text-cyan-400 text-xs">discord.com →</span>
+                    </a>
+                    <a href="https://hashnode.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400">Hashnode</h3>
+                        <p class="text-slate-400 mb-3">Платформа для технических блогов разработчиков</p>
+                        <span class="text-cyan-400 text-xs">hashnode.com →</span>
+                    </a>
+                    <a href="https://css-tricks.com/" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-xl mb-2 group-hover:text-cyan-400">CSS-Tricks</h3>
+                        <p class="text-slate-400 mb-3">Статьи, руководства и советы по веб-разработке</p>
+                        <span class="text-cyan-400 text-xs">css-tricks.com →</span>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    YouTube каналы
+                </h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <a href="https://www.youtube.com/@TraversyMedia" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Traversy Media</h3>
+                        <p class="text-slate-400 text-sm mb-3">Практические туториалы по веб-разработке</p>
+                        <span class="text-cyan-400 text-xs">youtube.com/@TraversyMedia →</span>
+                    </a>
+                    <a href="https://www.youtube.com/@WebDevSimplified" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Web Dev Simplified</h3>
+                        <p class="text-slate-400 text-sm mb-3">Простые объяснения сложных концепций</p>
+                        <span class="text-cyan-400 text-xs">youtube.com/@WebDevSimplified →</span>
+                    </a>
+                    <a href="https://www.youtube.com/@KevinPowell" target="_blank" rel="noopener noreferrer" class="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/50 transition-all">
+                        <h3 class="font-bold text-lg mb-2 text-cyan-400">Kevin Powell</h3>
+                        <p class="text-slate-400 text-sm mb-3">Эксперт по CSS и адаптивному дизайну</p>
+                        <span class="text-cyan-400 text-xs">youtube.com/@KevinPowell →</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Начните своё путешествие</h2>
+            <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+                Используйте эти ресурсы для углубления знаний и создания потрясающих проектов
+            </p>
+            <a href="index.html" class="inline-block px-8 py-4 bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-semibold rounded-lg transition-all transform hover:scale-105">
+                Вернуться на главную
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 px-4 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto text-center text-slate-400 text-sm">
+            <p>&copy; 2025 ДГУ ФИиИТ Раджабов.Б.П</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

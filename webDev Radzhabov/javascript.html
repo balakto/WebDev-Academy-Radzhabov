@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - WebDev Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+    <nav class="fixed top-0 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-800 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                    </svg>
+                    <span class="text-xl font-bold">WebDev Academy</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-slate-300 hover:text-cyan-400 transition-colors">Главная</a>
+                    <a href="html.html" class="text-slate-300 hover:text-cyan-400 transition-colors">HTML</a>
+                    <a href="css.html" class="text-slate-300 hover:text-cyan-400 transition-colors">CSS</a>
+                    <a href="javascript.html" class="text-cyan-400 hover:text-cyan-300 transition-colors">JavaScript</a>
+                    <a href="resources.html" class="text-slate-300 hover:text-cyan-400 transition-colors">Ресурсы</a>
+                    <a href="about.html" class="text-slate-300 hover:text-cyan-400 transition-colors">О проекте</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-slate-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-slate-900 border-t border-slate-800">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-slate-300 hover:text-cyan-400">Главная</a>
+                <a href="html.html" class="block text-slate-300 hover:text-cyan-400">HTML</a>
+                <a href="css.html" class="block text-slate-300 hover:text-cyan-400">CSS</a>
+                <a href="javascript.html" class="block text-cyan-400 hover:text-cyan-300">JavaScript</a>
+                <a href="resources.html" class="block text-slate-300 hover:text-cyan-400">Ресурсы</a>
+                <a href="about.html" class="block text-slate-300 hover:text-cyan-400">О проекте</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-12 px-4 bg-gradient-to-br from-yellow-500/10 to-orange-500/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl">
+                <div class="w-20 h-20 bg-yellow-500/10 rounded-2xl flex items-center justify-center mb-6">
+                    <svg class="w-12 h-12 text-yellow-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M3 3h18v18H3V3zm16.525 13.707c-.131-.821-.666-1.511-2.252-2.155-.552-.259-1.165-.438-1.349-.854-.068-.248-.078-.382-.034-.529.113-.484.687-.629 1.137-.495.293.09.563.315.732.676.775-.507.775-.507 1.316-.844-.203-.314-.304-.451-.439-.586-.473-.528-1.103-.798-2.126-.775l-.528.067c-.507.124-.991.395-1.283.754-.855.968-.611 2.648.68 3.342 1.278.738 3.146.901 3.382 1.603.24.78-.174 1.122-1.035 1.186-.873.069-1.409-.229-1.955-.867l-1.372.788c.157.359.337.517.607.832 1.305 1.316 4.568 1.249 5.153-.754.021-.067.18-.528.056-1.237l.034.049zm-6.737-5.434h-1.686c0 1.453-.007 2.898-.007 4.354 0 .924.047 1.772-.104 2.033-.247.517-.886.451-1.175.359-.297-.146-.448-.349-.623-.641-.047-.078-.082-.146-.095-.146l-1.368.844c.229.473.563.879.994 1.137.641.383 1.502.507 2.404.305.588-.17 1.095-.519 1.358-1.059.384-.697.302-1.553.299-2.509.008-1.541 0-3.083 0-4.635l.003-.042z"/>
+                    </svg>
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">JavaScript</h1>
+                <p class="text-xl text-slate-400 leading-relaxed">
+                    Язык программирования для создания интерактивных веб-страниц. Добавьте динамику, обработку событий и логику в ваши проекты.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Sidebar -->
+                <div class="lg:col-span-1">
+                    <div class="sticky top-24 bg-slate-900/50 border border-slate-800 rounded-xl p-6">
+                        <h3 class="font-bold mb-4 text-lg">Содержание</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li><a href="#intro" class="text-slate-400 hover:text-cyan-400 transition-colors">Что такое JavaScript?</a></li>
+                            <li><a href="#variables" class="text-slate-400 hover:text-cyan-400 transition-colors">Переменные</a></li>
+                            <li><a href="#functions" class="text-slate-400 hover:text-cyan-400 transition-colors">Функции</a></li>
+                            <li><a href="#dom" class="text-slate-400 hover:text-cyan-400 transition-colors">Работа с DOM</a></li>
+                            <li><a href="#events" class="text-slate-400 hover:text-cyan-400 transition-colors">События</a></li>
+                            <li><a href="#demo" class="text-slate-400 hover:text-cyan-400 transition-colors">Интерактивные демо</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 space-y-12">
+
+                    <div id="intro">
+                        <h2 class="text-3xl font-bold mb-4">Что такое JavaScript?</h2>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            JavaScript — это высокоуровневый, интерпретируемый язык программирования, который позволяет создавать интерактивные веб-страницы. Это одна из основных технологий Всемирной паутины наряду с HTML и CSS.
+                        </p>
+                        <div class="bg-slate-900 border border-slate-800 rounded-lg p-6">
+                            <div class="flex items-center gap-2 mb-4">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                <span class="ml-2 text-sm text-slate-500">script.js</span>
+                            </div>
+                            <pre class="text-sm text-slate-300 overflow-x-auto"><code>// Вывод сообщения в консоль
+                                console.log('Привет, JavaScript!');
+
+                                // Изменение содержимого элемента
+                                document.getElementById('demo').textContent = 'Новый текст';</code></pre>
+                        </div>
+                    </div>
+
+                    <div id="variables">
+                        <h2 class="text-3xl font-bold mb-4">Переменные и типы данных</h2>
+                        <p class="text-slate-400 leading-relaxed mb-6">
+                            Переменные используются для хранения данных. В JavaScript есть три способа объявления переменных.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-6">
+                                <h3 class="font-bold mb-2 text-yellow-400">let</h3>
+                                <p class="text-sm text-slate-400 mb-3">Переменная с блочной областью видимости</p>
+                                <div class="bg-slate-950 rounded p-3 text-sm">
+                                    <code class="text-slate-300">let name = 'Иван';</code>
+                                </div>
+                            </div>
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-6">
+                                <h3 class="font-bold mb-2 text-yellow-400">const</h3>
+                                <p class="text-sm text-slate-400 mb-3">Константа, значение нельзя изменить</p>
+                                <div class="bg-slate-950 rounded p-3 text-sm">
+                                    <code class="text-slate-300">const PI = 3.14159;</code>
+                                </div>
+                            </div>
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-6">
+                                <h3 class="font-bold mb-2 text-yellow-400">var</h3>
+                                <p class="text-sm text-slate-400 mb-3">Устаревший способ (не рекомендуется)</p>
+                                <div class="bg-slate-950 rounded p-3 text-sm">
+                                    <code class="text-slate-300">var age = 25;</code>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="functions">
+                        <h2 class="text-3xl font-bold mb-4">Функции</h2>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Функции — это блоки кода, которые можно вызывать многократно.
+                        </p>
+                        <div class="bg-slate-900 border border-slate-800 rounded-lg p-6">
+                            <pre class="text-sm text-slate-300 overflow-x-auto"><code>// Объявление функции
+                                function greet(name) {
+                                    return `Привет, ${name}!`;
+                                }
+
+                                // Вызов функции
+                                console.log(greet('Мария')); // Привет, Мария!
+
+                                // Стрелочная функция (ES6)
+                                const add = (a, b) => a + b;
+                                console.log(add(5, 3)); // 8</code></pre>
+                        </div>
+                    </div>
+
+                    <div id="dom">
+                        <h2 class="text-3xl font-bold mb-4">Работа с DOM</h2>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            DOM (Document Object Model) позволяет JavaScript взаимодействовать с HTML элементами.
+                        </p>
+                        <div class="grid md:grid-cols-2 gap-4 mb-6">
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-4">
+                                <h4 class="font-bold text-yellow-400 mb-2">Выбор элементов</h4>
+                                <code class="text-sm text-slate-400">getElementById()<br>querySelector()</code>
+                            </div>
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-4">
+                                <h4 class="font-bold text-yellow-400 mb-2">Изменение контента</h4>
+                                <code class="text-sm text-slate-400">textContent<br>innerHTML</code>
+                            </div>
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-4">
+                                <h4 class="font-bold text-yellow-400 mb-2">Изменение стилей</h4>
+                                <code class="text-sm text-slate-400">style.property<br>classList</code>
+                            </div>
+                            <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-4">
+                                <h4 class="font-bold text-yellow-400 mb-2">Создание элементов</h4>
+                                <code class="text-sm text-slate-400">createElement()<br>appendChild()</code>
+                            </div>
+                        </div>
+                        <div class="bg-slate-900 border border-slate-800 rounded-lg p-6">
+                            <pre class="text-sm text-slate-300 overflow-x-auto"><code>// Изменение текста элемента
+                                const heading = document.querySelector('h1');
+                                heading.textContent = 'Новый заголовок';
+
+                                // Добавление класса
+                                heading.classList.add('highlight');</code></pre>
+                        </div>
+                    </div>
+
+                    <div id="events">
+                        <h2 class="text-3xl font-bold mb-4">Обработка событий</h2>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            События позволяют реагировать на действия пользователя.
+                        </p>
+                        <div class="bg-slate-900 border border-slate-800 rounded-lg p-6">
+                            <pre class="text-sm text-slate-300 overflow-x-auto"><code>// Обработка клика
+                                const button = document.querySelector('button');
+                                button.addEventListener('click', function() {
+                                    alert('Кнопка нажата!');
+                                });
+
+                                // Обработка ввода
+                                const input = document.querySelector('input');
+                                input.addEventListener('input', (e) => {
+                                    console.log(e.target.value);
+                                });</code></pre>
+                        </div>
+                    </div>
+
+                    <div id="demo" class="space-y-8">
+                        <div class="bg-gradient-to-br from-yellow-500/10 to-orange-500/10 border border-yellow-500/20 rounded-xl p-8">
+                            <h2 class="text-3xl font-bold mb-4">Интерактивные демо</h2>
+                            <p class="text-slate-400 leading-relaxed mb-6">
+                                Попробуйте JavaScript в действии! Взаимодействуйте с элементами ниже.
+                            </p>
+                            
+                            <div class="bg-slate-900 border border-slate-800 rounded-lg p-6 mb-6">
+                                <h3 class="font-bold text-xl mb-4">1. Генератор цветов</h3>
+                                <div class="flex flex-col items-center gap-4">
+                                    <div id="colorBox" class="w-48 h-48 rounded-lg bg-cyan-500 transition-all duration-300 shadow-lg"></div>
+                                    <button id="changeColorBtn" class="px-6 py-3 bg-yellow-500 hover:bg-yellow-600 text-slate-950 font-semibold rounded-lg transition-all">
+                                        Изменить цвет
+                                    </button>
+                                    <p id="clickCount" class="text-slate-400">Кликов: 0</p>
+                                    <p id="currentColor" class="text-cyan-400 font-mono text-sm"></p>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900 border border-slate-800 rounded-lg p-6 mb-6">
+                                <h3 class="font-bold text-xl mb-4">2. Счётчик</h3>
+                                <div class="flex flex-col items-center gap-4">
+                                    <div id="counterDisplay" class="text-6xl font-bold text-yellow-400">0</div>
+                                    <div class="flex gap-3">
+                                        <button id="decrementBtn" class="px-6 py-3 bg-red-500 hover:bg-red-600 text-white font-semibold rounded-lg transition-all">
+                                            - Минус
+                                        </button>
+                                        <button id="resetCounterBtn" class="px-6 py-3 bg-slate-700 hover:bg-slate-600 text-white font-semibold rounded-lg transition-all">
+                                            Сброс
+                                        </button>
+                                        <button id="incrementBtn" class="px-6 py-3 bg-green-500 hover:bg-green-600 text-white font-semibold rounded-lg transition-all">
+                                            Плюс +
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900 border border-slate-800 rounded-lg p-6 mb-6">
+                                <h3 class="font-bold text-xl mb-4">3. Манипулятор текста</h3>
+                                <div class="space-y-4">
+                                    <input type="text" id="textInput" placeholder="Введите текст..." class="w-full px-4 py-3 bg-slate-950 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:border-yellow-500">
+                                    <div class="flex flex-wrap gap-2">
+                                        <button id="upperCaseBtn" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-sm transition-all">
+                                            ВЕРХНИЙ РЕГИСТР
+                                        </button>
+                                        <button id="lowerCaseBtn" class="px-4 py-2 bg-purple-500 hover:bg-purple-600 text-white rounded-lg text-sm transition-all">
+                                            нижний регистр
+                                        </button>
+                                        <button id="reverseBtn" class="px-4 py-2 bg-pink-500 hover:bg-pink-600 text-white rounded-lg text-sm transition-all">
+                                            Перевернуть
+                                        </button>
+                                        <button id="clearTextBtn" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-sm transition-all">
+                                            Очистить
+                                        </button>
+                                    </div>
+                                    <div id="textOutput" class="p-4 bg-slate-950 rounded-lg min-h-[60px] text-slate-300"></div>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900 border border-slate-800 rounded-lg p-6">
+                                <h3 class="font-bold text-xl mb-4">4. Список задач (To-Do)</h3>
+                                <div class="space-y-4">
+                                    <div class="flex gap-2">
+                                        <input type="text" id="todoInput" placeholder="Добавить задачу..." class="flex-1 px-4 py-3 bg-slate-950 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:border-yellow-500">
+                                        <button id="addTodoBtn" class="px-6 py-3 bg-yellow-500 hover:bg-yellow-600 text-slate-950 font-semibold rounded-lg transition-all">
+                                            Добавить
+                                        </button>
+                                    </div>
+                                    <ul id="todoList" class="space-y-2"></ul>
+                                    <p id="todoCount" class="text-sm text-slate-400">Задач: 0</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="resources.html" class="inline-block px-8 py-4 bg-yellow-500 hover:bg-yellow-600 text-slate-950 font-semibold rounded-lg transition-all transform hover:scale-105">
+                            Посмотреть полезные ресурсы →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-4 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto text-center text-slate-400 text-sm">
+            <p>&copy; 2025 ДГУ ФИиИТ Раджабов.Б.П</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        
+        let clicks = 0;
+        const colors = ['#22d3ee', '#3b82f6', '#8b5cf6', '#ec4899', '#f59e0b', '#10b981', '#ef4444', '#06b6d4'];
+        
+        document.getElementById('changeColorBtn')?.addEventListener('click', function() {
+            clicks++;
+            const colorBox = document.getElementById('colorBox');
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            colorBox.style.backgroundColor = randomColor;
+            document.getElementById('clickCount').textContent = `Кликов: ${clicks}`;
+            document.getElementById('currentColor').textContent = `Текущий цвет: ${randomColor}`;
+        });
+
+        let counter = 0;
+        const counterDisplay = document.getElementById('counterDisplay');
+        
+        document.getElementById('incrementBtn')?.addEventListener('click', () => {
+            counter++;
+            counterDisplay.textContent = counter;
+            counterDisplay.style.color = counter > 0 ? '#4ade80' : counter < 0 ? '#f87171' : '#facc15';
+        });
+        
+        document.getElementById('decrementBtn')?.addEventListener('click', () => {
+            counter--;
+            counterDisplay.textContent = counter;
+            counterDisplay.style.color = counter > 0 ? '#4ade80' : counter < 0 ? '#f87171' : '#facc15';
+        });
+        
+        document.getElementById('resetCounterBtn')?.addEventListener('click', () => {
+            counter = 0;
+            counterDisplay.textContent = counter;
+            counterDisplay.style.color = '#facc15';
+        });
+
+        const textInput = document.getElementById('textInput');
+        const textOutput = document.getElementById('textOutput');
+        
+        document.getElementById('upperCaseBtn')?.addEventListener('click', () => {
+            textOutput.textContent = textInput.value.toUpperCase();
+        });
+        
+        document.getElementById('lowerCaseBtn')?.addEventListener('click', () => {
+            textOutput.textContent = textInput.value.toLowerCase();
+        });
+        
+        document.getElementById('reverseBtn')?.addEventListener('click', () => {
+            textOutput.textContent = textInput.value.split('').reverse().join('');
+        });
+        
+        document.getElementById('clearTextBtn')?.addEventListener('click', () => {
+            textInput.value = '';
+            textOutput.textContent = '';
+        });
+
+        let todos = [];
+        const todoInput = document.getElementById('todoInput');
+        const todoList = document.getElementById('todoList');
+        const todoCount = document.getElementById('todoCount');
+        
+        function renderTodos() {
+            todoList.innerHTML = '';
+            todos.forEach((todo, index) => {
+                const li = document.createElement('li');
+                li.className = 'flex items-center gap-3 p-3 bg-slate-900 rounded-lg';
+                li.innerHTML = `
+                    <input type="checkbox" ${todo.completed ? 'checked' : ''} class="w-5 h-5 cursor-pointer" onchange="toggleTodo(${index})">
+                    <span class="${todo.completed ? 'line-through text-slate-500' : 'text-slate-300'} flex-1">${todo.text}</span>
+                    <button onclick="deleteTodo(${index})" class="px-3 py-1 bg-red-500 hover:bg-red-600 text-white text-sm rounded transition-all">
+                        Удалить
+                    </button>
+                `;
+                todoList.appendChild(li);
+            });
+            todoCount.textContent = `Задач: ${todos.length} (выполнено: ${todos.filter(t => t.completed).length})`;
+        }
+        
+        window.toggleTodo = function(index) {
+            todos[index].completed = !todos[index].completed;
+            renderTodos();
+        };
+        
+        window.deleteTodo = function(index) {
+            todos.splice(index, 1);
+            renderTodos();
+        };
+        
+        document.getElementById('addTodoBtn')?.addEventListener('click', () => {
+            if (todoInput.value.trim()) {
+                todos.push({ text: todoInput.value, completed: false });
+                todoInput.value = '';
+                renderTodos();
+            }
+        });
+        
+        todoInput?.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && todoInput.value.trim()) {
+                todos.push({ text: todoInput.value, completed: false });
+                todoInput.value = '';
+                renderTodos();
+            }
+        });
+    </script>
+</body>
+</html>
